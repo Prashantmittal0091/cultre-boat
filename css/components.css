@@ -474,6 +474,17 @@
   background-color: var(--color-surface);
 }
 
+.form-control.is-invalid {
+  border-color: #b42318;
+  background-color: #fffbfa;
+}
+
+.form-error {
+  font-size: var(--text-xs);
+  color: #b42318;
+  font-weight: 500;
+}
+
 .form-feedback {
   margin-top: 1rem;
   padding: 0.9rem 1rem;
@@ -482,6 +493,23 @@
   color: #16592b;
   font-size: var(--text-sm);
   font-weight: 500;
+}
+
+.form-feedback--error {
+  background-color: #fef3f2;
+  color: #912018;
+  border: 1px solid #fecdca;
+}
+
+.form-feedback--loading {
+  background-color: var(--color-navy-100);
+  color: var(--color-navy-900);
+}
+
+.btn[disabled] {
+  opacity: 0.68;
+  cursor: wait;
+  transform: none;
 }
 
 /* ---------- Site Footer ---------- */

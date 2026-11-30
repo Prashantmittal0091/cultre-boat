@@ -31,7 +31,7 @@ window.CultreBoat.CLIENTS = [
     scope: ['Social Media', 'Creative Direction', 'Campaigns'],
     featured: true,
     theme: 'fashion',
-    image: 'assets/images/work-fashion.jpg',
+    image: 'assets/images/work-fashion.webp',
     metric: 'Multi-designer luxury retail storytelling',
     summary: 'Built high-impact editorial social calendars, designer spotlight reels, and seasonal campaign narratives for India’s premier luxury fashion destination.'
   },
@@ -43,7 +43,7 @@ window.CultreBoat.CLIENTS = [
     scope: ['Brand Strategy', 'Social Media', 'Visual Design'],
     featured: true,
     theme: 'food',
-    image: 'assets/images/work-coffee.jpg',
+    image: 'assets/images/work-coffee.webp',
     metric: 'Heritage roastery modernized for digital audiences',
     summary: 'Translated a legacy Delhi coffee roastery into a warm, sensory digital presence through brew guides, heritage storytelling, and community engagement.'
   },
@@ -55,7 +55,7 @@ window.CultreBoat.CLIENTS = [
     scope: ['Social Media', 'PR & Influencers', 'Content Creation'],
     featured: true,
     theme: 'acc',
-    image: 'assets/images/work-footwear.jpg',
+    image: 'assets/images/work-footwear.webp',
     metric: 'Craftsmanship-led footwear & celebrity placements',
     summary: 'Positioned artisanal leather footwear through sleek product editorial, stylist sourcing, and creator-led wardrobe styling.'
   },
@@ -67,7 +67,7 @@ window.CultreBoat.CLIENTS = [
     scope: ['Brand Identity', 'Social Media', 'Creator Seeding'],
     featured: true,
     theme: 'beauty',
-    image: 'assets/images/work-beauty.jpg',
+    image: 'assets/images/work-beauty.webp',
     metric: 'Cohesive launch & skincare education system',
     summary: 'Crafted a clean, modern visual vocabulary and educational beauty content pillar designed to build trust and repeat community engagement.'
   },
@@ -79,7 +79,7 @@ window.CultreBoat.CLIENTS = [
     scope: ['Creative Direction', 'Social Media', 'Print & Digital'],
     featured: true,
     theme: 'decor',
-    image: 'assets/images/work-decor.jpg',
+    image: 'assets/images/work-decor.webp',
     metric: 'Editorial showcase for handcrafted home objects',
     summary: 'Elevated artisanal home decor collections with gallery-inspired layouts, material storytelling, and exhibition-ready visual guidelines.'
   },
@@ -91,7 +91,7 @@ window.CultreBoat.CLIENTS = [
     scope: ['Social Media', 'PR', 'Campaign Strategy'],
     featured: true,
     theme: 'life',
-    image: 'assets/images/work-eyewear.jpg',
+    image: 'assets/images/work-eyewear.webp',
     metric: 'Luxury eyewear positioning across retail & social',
     summary: 'Blended heritage optical authority with contemporary fashion-forward eyewear edits and targeted press/stylist outreach.'
   },

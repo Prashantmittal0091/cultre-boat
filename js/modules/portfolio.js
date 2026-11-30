@@ -132,7 +132,7 @@ window.CultreBoat.initPortfolio = function () {
           <div class="case-card__footer">
             <span>${client.scope.slice(0, 2).join(' · ')}</span>
             <button type="button" class="btn btn--outline btn--sm" data-client-id="${client.id}">
-              View Brief <span class="btn__arrow" aria-hidden="true">→</span>
+              View project <span class="btn__arrow" aria-hidden="true">→</span>
             </button>
           </div>
         </div>

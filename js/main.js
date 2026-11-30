@@ -14,6 +14,10 @@ document.addEventListener('DOMContentLoaded', () => {
     window.CultreBoat.initPortfolio();
   }
 
+  if (document.getElementById('design-gallery') && typeof window.CultreBoat.initDesignLightbox === 'function') {
+    window.CultreBoat.initDesignLightbox();
+  }
+
   if (typeof window.CultreBoat.initAnimations === 'function') {
     window.CultreBoat.initAnimations();
   }

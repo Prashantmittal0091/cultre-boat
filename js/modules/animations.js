@@ -81,12 +81,14 @@ window.CultreBoat.initAnimations = function () {
   }
 
   // Auto-assign stagger delays to sibling .reveal elements inside grids
-  document.querySelectorAll('.services-grid, .featured-grid, .process-grid').forEach((grid) => {
-    const items = grid.querySelectorAll('.reveal');
-    items.forEach((item, index) => {
-      item.style.setProperty('--reveal-delay', String(index));
+  document
+    .querySelectorAll('.services-grid, .featured-grid, .process-grid, .celebrity-grid, .design-pillars-grid, .design-gallery')
+    .forEach((grid) => {
+      const items = grid.querySelectorAll('.reveal');
+      items.forEach((item, index) => {
+        item.style.setProperty('--reveal-delay', String(index));
+      });
     });
-  });
 
   if (prefersReducedMotion || !('IntersectionObserver' in window)) {
     revealNodes.forEach((node) => node.classList.add('is-visible'));
