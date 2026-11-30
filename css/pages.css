@@ -501,13 +501,50 @@
 
 .case-card__visual {
   position: relative;
-  height: 220px;
-  padding: 1.5rem;
+  height: 230px;
+  padding: 1.35rem 1.5rem;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
   color: var(--color-text-on-dark);
   overflow: hidden;
+}
+
+.case-card__visual .tag {
+  position: relative;
+  z-index: 2;
+  align-self: flex-start;
+  background-color: rgba(15, 28, 39, 0.72);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+}
+
+.case-card__img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: 0;
+  transition: transform 640ms var(--ease-out);
+}
+
+.case-card:hover .case-card__img {
+  transform: scale(1.06);
+}
+
+.case-card__scrim {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: linear-gradient(
+    180deg,
+    rgba(15, 28, 39, 0.56) 0%,
+    rgba(15, 28, 39, 0.12) 48%,
+    rgba(15, 28, 39, 0.62) 100%
+  );
+  pointer-events: none;
 }
 
 /* Editorial color themes for case-study art direction */
@@ -557,11 +594,14 @@
 }
 
 .case-card__monogram {
+  position: relative;
+  z-index: 2;
   font-family: var(--font-display);
-  font-size: 3.1rem;
+  font-size: 2.5rem;
   font-weight: 600;
   line-height: 1;
-  opacity: 0.92;
+  opacity: 0.94;
+  text-shadow: 0 2px 14px rgba(15, 28, 39, 0.55);
   transition: transform 420ms var(--ease-out), opacity 320ms;
   transform-origin: left bottom;
 }
@@ -1220,10 +1260,18 @@
   padding: 1.5rem;
   display: flex;
   flex-direction: column;
-  gap: 0.85rem;
+  justify-content: space-between;
+  gap: 1rem;
+  height: 100%;
   transition: transform var(--duration-base) var(--ease-out),
               box-shadow var(--duration-base),
               border-color var(--duration-base);
+}
+
+.ig-campaign-card__top {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
 }
 
 .ig-campaign-card:hover {
@@ -1263,7 +1311,49 @@
   display: flex;
   justify-content: space-between;
   align-items: center;
+  gap: 0.75rem;
   font-size: var(--text-xs);
   font-weight: 600;
   color: var(--color-navy-700);
+}
+
+.ig-campaign-card__footer > span,
+.ig-campaign-card__footer > a {
+  white-space: nowrap;
+}
+
+/* ---------- Explicit Mobile Layout Safeguards (Phones <= 768px) ---------- */
+@media (max-width: 768px) {
+  .hero-grid,
+  .services-grid,
+  .featured-grid,
+  .featured-grid--three,
+  .process-grid,
+  .ig-campaigns,
+  .cta-band,
+  .roster-grid,
+  .footer-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero {
+    padding-block: 2.25rem 2.75rem;
+  }
+
+  .hero__title {
+    font-size: clamp(2.15rem, 9.5vw, 2.75rem);
+  }
+
+  .hero__actions .btn,
+  .cta-band__actions .btn {
+    width: 100%;
+  }
+
+  .hero__metrics {
+    gap: 0.75rem;
+  }
+
+  .ig-banner {
+    padding: 1.25rem;
+  }
 }

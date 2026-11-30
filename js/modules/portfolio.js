@@ -122,8 +122,9 @@ window.CultreBoat.initPortfolio = function () {
         (client, idx) => `
       <article class="case-card reveal" style="--reveal-delay: ${idx}">
         <div class="case-card__visual case-card__visual--${client.theme || 'fashion'}">
+          ${client.image ? `<img class="case-card__img" src="${client.image}" alt="${client.name} editorial showcase" loading="lazy" /><div class="case-card__scrim" aria-hidden="true"></div>` : ''}
           <span class="tag tag--dark">${client.categoryLabel}</span>
-          <div class="case-card__monogram" aria-hidden="true">${getInitials(client.name)}</div>
+          ${client.image ? '' : `<div class="case-card__monogram" aria-hidden="true">${getInitials(client.name)}</div>`}
         </div>
         <div class="case-card__body">
           <h3 class="case-card__title">${client.name}</h3>
