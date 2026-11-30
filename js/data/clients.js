@@ -145,8 +145,8 @@ window.CultreBoat.CLIENTS = [
     name: 'Zevar by Geeta',
     category: 'accessories',
     categoryLabel: 'Accessories',
-    scope: ['Social Media', 'PR', 'Celebrity Campaigns'],
-    metric: 'Janhvi Kapoor × Zevar by Geeta ("Nagina") campaign',
-    summary: 'Directed cinematic, nostalgia-inspired fine jewelry storytelling featuring Janhvi Kapoor—blending editorial reels, celebrity PR placements, and luxury social craft.'
+    scope: ['Social Media', 'PR'],
+    metric: 'Jewellery social media & brand storytelling',
+    summary: 'Crafted editorial reels, product storytelling, and social media direction for designer jewellery label Zevar by Geeta.'
   }
 ];

@@ -32,7 +32,7 @@ window.CultreBoat.initAnimations = function () {
         watermark: 'SOCIAL',
         quote: '“Scroll-stopping feeds, cultural reels, and community-first storytelling built to turn attention into retention.”',
         cards: [
-          { href: 'work.html?category=accessories', brand: 'Zevar by Geeta', meta: 'Accessories · Janhvi Kapoor "Nagina" Reels' },
+          { href: 'work.html?category=accessories', brand: 'Zevar by Geeta', meta: 'Accessories · Jewellery Social & Content' },
           { href: 'work.html?category=beauty', brand: 'Koe Beauty', meta: 'Beauty · Launch Playbook & Creator Seeding' },
           { href: 'work.html?category=food', brand: 'Gaon Restaurants', meta: 'Food · Editorial Feeds & Digital Storytelling' }
         ]
@@ -41,7 +41,7 @@ window.CultreBoat.initAnimations = function () {
         watermark: 'PR · MEDIA',
         quote: '“From curated PR gifts and intimate pop-ups to celebrity sourcing and stylist placements that build cultural trust.”',
         cards: [
-          { href: 'work.html?category=accessories', brand: 'Zevar by Geeta', meta: 'PR & Celebrity · Janhvi Kapoor Feature' },
+          { href: 'work.html?category=accessories', brand: 'Zevar by Geeta', meta: 'Accessories · PR & Brand Storytelling' },
           { href: 'work.html?category=accessories', brand: 'Dmodot', meta: 'Accessories · Celebrity Sourcing & Stylist PR' },
           { href: 'work.html?category=fashion', brand: 'Vasansi Jaipur', meta: 'Fashion · Pop-Ups, Media & Press Relations' }
         ]

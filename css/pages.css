@@ -148,7 +148,8 @@
 .metric__label {
   margin-top: 0.35rem;
   font-size: var(--text-xs);
-  color: var(--color-text-muted);
+  font-weight: 500;
+  color: var(--color-text-secondary);
   text-transform: uppercase;
   letter-spacing: 0.06em;
 }
@@ -161,6 +162,7 @@
   color: var(--color-text-on-dark);
   border-radius: var(--radius-lg);
   padding: clamp(1.5rem, 3.5vw, 2.5rem);
+  padding-bottom: clamp(2.75rem, 5vw, 4rem);
   box-shadow: var(--shadow-lg);
   display: flex;
   flex-direction: column;
@@ -1122,14 +1124,14 @@
 
 .hero-showcase__watermark {
   position: absolute;
-  right: 1rem;
-  bottom: 0.5rem;
+  right: 1.25rem;
+  bottom: -0.35rem;
   font-family: var(--font-sans);
-  font-size: clamp(3.5rem, 6vw, 5.25rem);
+  font-size: clamp(2.75rem, 4.8vw, 4rem);
   font-weight: 800;
-  letter-spacing: 0.06em;
+  letter-spacing: 0.08em;
   line-height: 0.9;
-  color: rgba(255, 255, 255, 0.045);
+  color: rgba(255, 255, 255, 0.025);
   pointer-events: none;
   user-select: none;
   transition: opacity 240ms var(--ease-out), transform 280ms var(--ease-out);
