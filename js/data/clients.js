@@ -1,8 +1,8 @@
 /**
  * Cultre Boat — Client Roster & Case Study Data
  * --------------------------------------------------------------------------
- * Extracted from cultreboat.com/social-scroll (52 real client partners) and
- * enriched with structured categories, service scopes, and brief narratives
+ * Brand partners featured across design, PR, and social media work.
+ * Enriched with structured categories, service scopes, and brief narratives
  * for interactive filtering and case-study inspection.
  *
  * Interview Tip: Adding or editing a client here automatically updates the

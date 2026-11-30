@@ -3,7 +3,7 @@
  * --------------------------------------------------------------------------
  * Powers:
  * 1. Dynamic category filter pills with live counts
- * 2. Instant search across 52+ client brands & deliverables
+ * 2. Instant search across brand clients & deliverables
  * 3. URL query param syncing (?category=fashion)
  * 4. Accessible Case Study detail modal on card click
  */
