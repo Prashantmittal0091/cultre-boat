@@ -11,6 +11,7 @@
 html {
   scroll-behavior: smooth;
   -webkit-text-size-adjust: 100%;
+  background-color: var(--color-canvas);
 }
 
 body {
@@ -21,6 +22,7 @@ body {
   color: var(--color-text-primary);
   background-color: var(--color-canvas);
   overflow-x: hidden;
+  overflow-x: clip;
   -webkit-font-smoothing: antialiased;
 }
 
@@ -205,29 +207,33 @@ p {
   color: var(--color-text-on-dark-muted);
 }
 
-/* Scroll Reveal Animations (progressive enhancement) */
+/* Scroll Reveal Animations (progressive enhancement: visible by default unless .js-anim is active) */
 .reveal {
+  opacity: 1;
+  transform: none;
+}
+
+.js-anim .reveal {
   opacity: 0;
-  transform: translateY(26px);
-  transition: opacity 680ms var(--ease-out),
-              transform 680ms var(--ease-out);
-  transition-delay: calc(var(--reveal-delay, 0) * 90ms);
-  will-change: opacity, transform;
+  transform: translateY(22px);
+  transition: opacity 620ms var(--ease-out),
+              transform 620ms var(--ease-out);
+  transition-delay: calc(var(--reveal-delay, 0) * 80ms);
 }
 
-.reveal--left {
-  transform: translateX(-28px);
+.js-anim .reveal--left {
+  transform: translateX(-24px);
 }
 
-.reveal--right {
-  transform: translateX(28px);
+.js-anim .reveal--right {
+  transform: translateX(24px);
 }
 
-.reveal--scale {
-  transform: translateY(20px) scale(0.96);
+.js-anim .reveal--scale {
+  transform: translateY(16px) scale(0.97);
 }
 
-.reveal.is-visible {
+.js-anim .reveal.is-visible {
   opacity: 1;
   transform: translate3d(0, 0, 0) scale(1);
 }
@@ -276,13 +282,24 @@ p {
   }
 
   .reveal,
-  .reveal--left,
-  .reveal--right,
-  .reveal--scale {
-    opacity: 1;
-    transform: none;
-    transition: none;
-    will-change: auto;
+  .js-anim .reveal,
+  .js-anim .reveal--left,
+  .js-anim .reveal--right,
+  .js-anim .reveal--scale,
+  .hero-intro .eyebrow,
+  .hero-intro .hero__title,
+  .hero-intro .hero__subtitle,
+  .hero-intro .hero__actions,
+  .hero-intro .hero__metrics,
+  .hero-showcase,
+  .showcase-mini,
+  .page-hero__title,
+  .page-hero__lead,
+  .page-hero__stats {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+    animation: none !important;
   }
 
   .roster-card.is-entering {

@@ -93,6 +93,8 @@ window.CultreBoat.initAnimations = function () {
     return;
   }
 
+  document.documentElement.classList.add('js-anim');
+
   // 1. Top reading progress bar
   const progressWrap = document.createElement('div');
   progressWrap.className = 'scroll-progress';
@@ -100,26 +102,37 @@ window.CultreBoat.initAnimations = function () {
   progressWrap.innerHTML = '<div class="scroll-progress__bar"></div>';
   document.body.prepend(progressWrap);
 
-  let progressRaf = null;
-  const updateScrollProgress = () => {
-    progressRaf = null;
+  const revealVisibleInOrAboveViewport = () => {
+    const thresholdY = window.innerHeight + 120;
+    revealNodes.forEach((node) => {
+      if (node.classList.contains('is-visible')) return;
+      const rect = node.getBoundingClientRect();
+      if (rect.top <= thresholdY) {
+        node.classList.add('is-visible');
+      }
+    });
+  };
+
+  let scrollRaf = null;
+  const onScrollOrResize = () => {
+    scrollRaf = null;
     const scrollMax = document.documentElement.scrollHeight - window.innerHeight;
     const ratio = scrollMax > 0 ? Math.min(Math.max(window.scrollY / scrollMax, 0), 1) : 0;
     document.documentElement.style.setProperty('--scroll-progress', ratio.toFixed(4));
+    revealVisibleInOrAboveViewport();
   };
 
-  window.addEventListener(
-    'scroll',
-    () => {
-      if (!progressRaf) {
-        progressRaf = requestAnimationFrame(updateScrollProgress);
-      }
-    },
-    { passive: true }
-  );
-  updateScrollProgress();
+  const scheduleScrollUpdate = () => {
+    if (!scrollRaf) {
+      scrollRaf = requestAnimationFrame(onScrollOrResize);
+    }
+  };
 
-  // 2. Scroll reveal observer
+  window.addEventListener('scroll', scheduleScrollUpdate, { passive: true });
+  window.addEventListener('resize', scheduleScrollUpdate, { passive: true });
+  window.addEventListener('hashchange', scheduleScrollUpdate);
+
+  // 2. Scroll reveal observer (generous rootMargin so tall mobile blocks trigger reliably)
   const revealObserver = new IntersectionObserver(
     (entries, observer) => {
       entries.forEach((entry) => {
@@ -128,10 +141,11 @@ window.CultreBoat.initAnimations = function () {
         observer.unobserve(entry.target);
       });
     },
-    { threshold: 0.12, rootMargin: '0px 0px -40px 0px' }
+    { threshold: 0.01, rootMargin: '120px 0px 120px 0px' }
   );
 
   revealNodes.forEach((node) => revealObserver.observe(node));
+  onScrollOrResize();
 
   // 3. Lightweight animated number counters (e.g., 10+, 52+)
   const counterNodes = document.querySelectorAll('[data-count-to]');
