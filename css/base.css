@@ -167,7 +167,8 @@ p {
 }
 
 .section--dark .heading-display em,
-.section--deep .heading-display em {
+.section--deep .heading-display em,
+.page-hero .heading-display em {
   color: var(--color-gold-soft);
 }
 
